@@ -1,0 +1,8 @@
+{
+    "name": "ds-engine/skeleton",
+    "description": "Reserved vendor namespace for ds-engine",
+    "type": "library",
+    "require": {
+        "php": ">=8.1"
+    }
+}
